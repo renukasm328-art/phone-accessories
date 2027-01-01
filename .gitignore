@@ -1,0 +1,11 @@
+node_modules/
+target/
+build/
+dist/
+.expo/
+.env
+.env.*
+*.class
+*.log
+.DS_Store
+Thumbs.db
